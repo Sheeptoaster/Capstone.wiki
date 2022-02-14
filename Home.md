@@ -12,9 +12,15 @@ Overview of Database Schema and relationships.
 ## [User Stories](https://github.com/Sheeptoaster/Capstone/wiki/User-Stories)
 ***
 
-## Component List and Frontend Routes
+## [Component List and Frontend Routes](https://github.com/Sheeptoaster/Capstone/wiki/Component-List-and-Frontend-Routes)
 ***
 
 ## Technologies
 ***
-Overview of Tech Stack
+Flask
+
+React
+
+CSS
+
+SQLAlchemy

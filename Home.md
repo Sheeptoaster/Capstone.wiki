@@ -1,4 +1,4 @@
-# Contents
+# Jake Weber Capstone Contents
 ***
 
 ## Database Schema

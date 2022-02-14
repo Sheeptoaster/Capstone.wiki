@@ -17,10 +17,10 @@ Overview of Database Schema and relationships.
 
 ## Technologies
 ***
-Flask
+[Flask](https://flask.palletsprojects.com/en/2.0.x/)
 
-React
+[React](https://reactjs.org/docs/getting-started.html)
 
-CSS
+[CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-SQLAlchemy
+[SQLAlchemy](https://docs.sqlalchemy.org/en/14/)

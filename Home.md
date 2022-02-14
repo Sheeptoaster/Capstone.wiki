@@ -9,7 +9,7 @@ Overview of Database Schema and relationships.
 ## [API Documentation](https://github.com/Sheeptoaster/Capstone/wiki/API-Documentation)
 ***
 
-## User Stories
+## [User Stories](https://github.com/Sheeptoaster/Capstone/wiki/User-Stories)
 ***
 
 ## Component List and Frontend Routes

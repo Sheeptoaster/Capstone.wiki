@@ -6,7 +6,7 @@
 Overview of Database Schema and relationships.
 
 
-## API Documentation
+## [API Documentation](https://github.com/Sheeptoaster/Capstone/wiki/API-Documentation)
 ***
 
 ## User Stories

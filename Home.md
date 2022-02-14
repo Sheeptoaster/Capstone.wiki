@@ -1,7 +1,7 @@
 # Jake Weber Capstone Contents
 ***
 
-## Database Schema
+## [Database Schema](https://github.com/Sheeptoaster/Capstone/wiki/Database-Schema)
 ***
 Overview of Database Schema and relationships.
 

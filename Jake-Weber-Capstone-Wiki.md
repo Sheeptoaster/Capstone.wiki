@@ -1,11 +1,13 @@
 # Contents
 
-### Database Schema
+## Database Schema
 
-### API Documentation
+## API Documentation
 
-### User Stories
+## User Stories
 
-### Component List and Frontend Routes
+## Component List and Frontend Routes
 
-### Technologies
+## Technologies
+***
+Overview of Tech Stack

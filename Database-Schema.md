@@ -1,10 +1,12 @@
 # Database Schema
 
 ## Schema 
-![image](https://user-images.githubusercontent.com/85136034/153963045-b02521ca-a52b-4234-90bc-c2d926a68264.png)
+![image](https://user-images.githubusercontent.com/85136034/153963754-a89103b7-de0a-49bb-a210-67bc39eafd25.png)
 
 
 
+
+## Tables
 
 |                | Users      |          |
 |----------------|------------|----------|
@@ -14,7 +16,7 @@
 | lastName       | string(55) | NOT NULL |
 | balance        | numeric    | NOT NULL |
 | hashedPassword | string     | NOT NULL |
-
+***
 
 |        | Stocks     |          |
 |--------|------------|----------|
@@ -22,7 +24,7 @@
 | name   | STRING(50) | NOT NULL |
 | ticker | string()   | NOT NULL |
 | price  | numeric    | NOT NULL |
-
+***
 
 |               | Portfolio |                       |
 |---------------|-----------|-----------------------|
@@ -31,7 +33,7 @@
 | stockId       | int       | NOT NULL FK Stocks.id |
 | count         | numeric   | NOT NULL              |
 | purchasePrice | numeric   | NOT NULL              |
-
+***
 
 |           | Transactions |                       |
 |-----------|--------------|-----------------------|
@@ -42,7 +44,7 @@
 | amount    | numeric      | NOT NULL              |
 | price     | numeric      | NOT NULL              |
 | timestamp | timestamp    | NOT NULL              |
-
+***
 
 |          | PriceHistory |                       |
 |----------|--------------|-----------------------|
@@ -51,7 +53,7 @@
 | price    | numeric      | NOT NULL              |
 | time     | timestamp    | NOT NULL              |
 | interval | varchar      | NOT NULL              |
-
+***
 
 |            | Watchlist |                       |
 |------------|-----------|-----------------------|

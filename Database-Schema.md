@@ -1,7 +1,8 @@
 # Database Schema
 
 ## Schema 
-![image](https://user-images.githubusercontent.com/85136034/153963754-a89103b7-de0a-49bb-a210-67bc39eafd25.png)
+![image](https://user-images.githubusercontent.com/85136034/154122612-0dd4f7f4-1e57-4f5d-b5a8-9f5cf0830960.png)
+
 
 
 
@@ -23,8 +24,9 @@
 |--------|------------|----------|
 | id     | INT        | PK       |
 | name   | STRING(50) | NOT NULL |
-| ticker | string()   | NOT NULL |
+| ticker | string     | NOT NULL |
 | price  | numeric    | NOT NULL |
+| weight | numeric    | NOT NULL |
 ***
 
 |               | Portfolio |                       |

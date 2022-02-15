@@ -13,6 +13,8 @@ User's will be able to view the stock information such as the current price (##B
 
 ## Watchlist
 
+User's will be able to view an overview, and detailed information on stocks in their watchlist.
+
 User's will be able to add stocks to their watchlist with a price alert value.
 
 User's will be able to remove stocks that they have added to their watchlist.

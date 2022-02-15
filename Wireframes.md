@@ -5,7 +5,8 @@
 ![image](https://user-images.githubusercontent.com/85136034/154118329-50828419-dfe3-4f12-8c9e-ee2c1febc1cd.png)
 
 ## Logged In Landing Page
-![image](https://user-images.githubusercontent.com/85136034/154118385-a79c8adf-315b-40f2-8bf8-b735e5c5a654.png)
+![image](https://user-images.githubusercontent.com/85136034/154122024-f2b4a615-8285-4b34-a0b6-c28524ea2438.png)
+
 
 ## User Dashboard User Tab
 ![image](https://user-images.githubusercontent.com/85136034/154120185-8aab90b4-7e1c-432b-bca4-56130652375b.png)

@@ -6,3 +6,13 @@
 
 ## Logged In Landing Page
 ![image](https://user-images.githubusercontent.com/85136034/154118385-a79c8adf-315b-40f2-8bf8-b735e5c5a654.png)
+
+## User Dashboard User Tab
+![image](https://user-images.githubusercontent.com/85136034/154120185-8aab90b4-7e1c-432b-bca4-56130652375b.png)
+
+### Portfolio Tab
+![image](https://user-images.githubusercontent.com/85136034/154121315-4dd26a89-5b49-4746-a034-a5e2faef8264.png)
+
+
+### Watchlist Tab
+![image](https://user-images.githubusercontent.com/85136034/154121836-9d75f60c-d39d-4ca8-86f3-97e486c095fb.png)

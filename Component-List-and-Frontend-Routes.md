@@ -56,14 +56,22 @@ View showing details of stock information/price chart
 
 ## Frontend Routes
 
-### Splash Page `/` Displays Login/Signup Forms if not authenticated
-### Splash Page `/` Displays Homepage if user authenticated
+### Splash Page 
+`/` 
 
-### User Dashboard `/p/:id`
+Displays Login/Signup Forms if not authenticated
 
-### User Portfolio `/p/:username/portfolio`
+Displays Homepage if user authenticated
 
-### User Watchlist `/p/:username/watchlist`
+### User Dashboard 
+`/p/:id`
 
-### Detailed View of Stock Information `/stocks/:stockId`
+### User Portfolio 
+`/p/:username/portfolio`
+
+### User Watchlist 
+`/p/:username/watchlist`
+
+### Detailed View of Stock Information 
+`/stocks/:stockId`
 

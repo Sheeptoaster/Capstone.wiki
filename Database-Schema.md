@@ -14,6 +14,7 @@
 | username       | STRING(25) | NOT NULL |
 | firstName      | string(55) | NOT NULL |
 | lastName       | string(55) | NOT NULL |
+| email | string(55) | NOT NULL |
 | balance        | numeric    | NOT NULL |
 | hashedPassword | string     | NOT NULL |
 ***

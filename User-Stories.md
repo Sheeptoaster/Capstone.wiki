@@ -11,6 +11,9 @@ U(ERR): User's will not be able to update their email to an email address that i
 
 
 ## Stocks
+C: User's will be able to list their own companies on the app.
+
+C(ERR): User's will be prompted to list again if the value entered is 0, or the stock name or ticker is already in use.
 
 R: User's will be able to view the stock information such as the current price (##BONUS User's will also be able to see historic price values, and volume traded)
 

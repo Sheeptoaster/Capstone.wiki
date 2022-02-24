@@ -5,14 +5,8 @@
 GET `/api/users/:userId`
 Will return user information.
 
-PUT `/api/users/:userId`
+PUT `/api/users/edit/:userId`
 Allows user to update their information.
-
-PUT `/api/users/:userId/balance`
-Run on transactions to update the user balance.
-
-GET `/api/users/:userId/transactions`
-Will allow user to see previous transactions
 
 
 ### Portfolios
@@ -20,11 +14,8 @@ Will allow user to see previous transactions
 GET `/api/portfolios/:userId`
 Allows user to view their portfolio.
 
-POST `/api/portfolios/:userId`
-Run when user purchase a stock
-
-PUT `/api/portfolios/:userId`
-Run when user purchases or sells partial amount of stock already owned.
+PUT `/api/portfolios/add/:stockId/:userId`
+Run when user purchases additional or sells partial amount of stock owned.
 
 DELETE `/api/portfolios/:userId`
 Run when user sells all of a particular stock in portfolio.
@@ -39,37 +30,48 @@ Allows user to view their watchlist.
 POST `/api/watchlists/:userId`
 Allows user to add stock to their watchlist.
 
-PUT `/api/watchlists/:userId`
+PUT `/api/watchlists/change/:stockId/:userId`
 Will allow user to update price alert value on stock currently in watchlist.
 
-DELETE `/api/watchlists/:userId`
+DELETE `/api/watchlists/change/:stockId/:userId`
 Removes a stock from user`s watchlist.
 
+GET `/api/watchlists/alert/:userId`
+Checks to see if any of the user's watchlist stocks have dropped under the price alert value.
 
 
 ## Stocks
 ***
 GET `/api/stocks/`
-Returns overview of all stocks.
+Updates the stock's price and weight, stores the updated values in the price history table, and purges data entries over 90 price histories old.
 
-GET `/api/stocks/:stockId`
-Allows user to view more details on individual stock.
+GET `/api/stocks/all/:userId`
+Returns overview of all stocks and if user owns/watches those stocks.
 
-POST `/api/stocks/`
-Allows user to add a stock.
+POST `/api/stocks/buy/:stockId/:userId`
+Allows user to purchase a stock.
 
-PUT `/api/stocks/:stockId`
-Allows a user to update stock name/ticker.
+PUT `/api/stocks/buy/:stockId/:userId`
+Allows a user to buy additional stocks that they already own.
 
-DELETE `/api/stocks/:stockId`
-If stock value drops to 0 stock is deleted from DB.
+DELETE `/api/stocks/sell/:stockId/:userId`
+Allows user to sell partial amount of stock they own.
 
-GET `/api/stocks/:stockId/history`
-Returns historical price data on an individual stock.
+DELETE `/api/stocks/sell/:stockId/:userId`
+Allows a user to sell all of a stock they currently own.
 
-POST `/api/stocks/:stockId/history`
-Adds current timestamp and price to historical price data for a stock.
+GET `/api/stocks/daily-change`
+Returns stocks that have gone up or down the most in value.
 
-DELETE `/api/stocks/:stockId/history`
-When historical data table for stock is over threshold, will remove older historical data.
+GET `/api/stocks/growth/:stockId`
+Returns stock information in format able to be used by charts.
 
+GET`/api/stocks/get/:stockId`
+Returns stock information.
+
+POST `/api/stocks/post/new`
+Allows users to create and list a new company.
+
+## Transactions
+GET `/api/transactions/get/:userId/`
+Returns transaction details for a user.
